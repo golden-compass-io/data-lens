@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Data Lens – JSON Data Viewer</title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="app">
+    <header class="app__header">
+        <h1>Data Lens</h1>
+        <p>JSON Data Viewer with Filters & Sorting</p>
+    </header>
+
+    <section class="input-section">
+        <textarea id="json-input" placeholder="Paste JSON here"></textarea>
+        <div class="input-section__controls">
+            <label for="file-input">Choose JSON File</label>
+            <input type="file" id="file-input" accept=".json" />
+            <button id="load-btn">Load Data</button>
+        </div>
+        <p id="error-msg" class="error-msg"></p>
+    </section>
+
+    <section class="controls">
+        <div class="controls__search">
+            <input type="text" id="search-input" autocomplete="off" placeholder="Search...">
+            <button id="export-btn">Export CSV</button>
+        </div>
+    </section>
+
+    <section class="table-section" id="table-container"></section>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
